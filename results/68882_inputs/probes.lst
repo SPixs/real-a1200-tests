@@ -1,0 +1,162 @@
+0	opmode $00 fp1,fp0
+1	opmode $01 fp1,fp0
+2	opmode $02 fp1,fp0
+3	opmode $03 fp1,fp0
+4	opmode $04 fp1,fp0
+5	opmode $05 fp1,fp0
+6	opmode $06 fp1,fp0
+7	opmode $07 fp1,fp0
+8	opmode $08 fp1,fp0
+9	opmode $09 fp1,fp0
+10	opmode $0a fp1,fp0
+11	opmode $0b fp1,fp0
+12	opmode $0c fp1,fp0
+13	opmode $0d fp1,fp0
+14	opmode $0e fp1,fp0
+15	opmode $0f fp1,fp0
+16	opmode $10 fp1,fp0
+17	opmode $11 fp1,fp0
+18	opmode $12 fp1,fp0
+19	opmode $13 fp1,fp0
+20	opmode $14 fp1,fp0
+21	opmode $15 fp1,fp0
+22	opmode $16 fp1,fp0
+23	opmode $17 fp1,fp0
+24	opmode $18 fp1,fp0
+25	opmode $19 fp1,fp0
+26	opmode $1a fp1,fp0
+27	opmode $1b fp1,fp0
+28	opmode $1c fp1,fp0
+29	opmode $1d fp1,fp0
+30	opmode $1e fp1,fp0
+31	opmode $1f fp1,fp0
+32	opmode $20 fp1,fp0
+33	opmode $21 fp1,fp0
+34	opmode $22 fp1,fp0
+35	opmode $23 fp1,fp0
+36	opmode $24 fp1,fp0
+37	opmode $25 fp1,fp0
+38	opmode $26 fp1,fp0
+39	opmode $27 fp1,fp0
+40	opmode $28 fp1,fp0
+41	opmode $29 fp1,fp0
+42	opmode $2a fp1,fp0
+43	opmode $2b fp1,fp0
+44	opmode $2c fp1,fp0
+45	opmode $2d fp1,fp0
+46	opmode $2e fp1,fp0
+47	opmode $2f fp1,fp0
+48	opmode $30 fp1,fp0
+49	opmode $31 fp1,fp0
+50	opmode $32 fp1,fp0
+51	opmode $33 fp1,fp0
+52	opmode $34 fp1,fp0
+53	opmode $35 fp1,fp0
+54	opmode $36 fp1,fp0
+55	opmode $37 fp1,fp0
+56	opmode $38 fp1,fp0
+57	opmode $39 fp1,fp0
+58	opmode $3a fp1,fp0
+59	opmode $3b fp1,fp0
+60	opmode $3c fp1,fp0
+61	opmode $3d fp1,fp0
+62	opmode $3e fp1,fp0
+63	opmode $3f fp1,fp0
+64	opmode $40 fp1,fp0
+65	opmode $41 fp1,fp0
+66	opmode $42 fp1,fp0
+67	opmode $43 fp1,fp0
+68	opmode $44 fp1,fp0
+69	opmode $45 fp1,fp0
+70	opmode $46 fp1,fp0
+71	opmode $47 fp1,fp0
+72	opmode $48 fp1,fp0
+73	opmode $49 fp1,fp0
+74	opmode $4a fp1,fp0
+75	opmode $4b fp1,fp0
+76	opmode $4c fp1,fp0
+77	opmode $4d fp1,fp0
+78	opmode $4e fp1,fp0
+79	opmode $4f fp1,fp0
+80	opmode $50 fp1,fp0
+81	opmode $51 fp1,fp0
+82	opmode $52 fp1,fp0
+83	opmode $53 fp1,fp0
+84	opmode $54 fp1,fp0
+85	opmode $55 fp1,fp0
+86	opmode $56 fp1,fp0
+87	opmode $57 fp1,fp0
+88	opmode $58 fp1,fp0
+89	opmode $59 fp1,fp0
+90	opmode $5a fp1,fp0
+91	opmode $5b fp1,fp0
+92	opmode $5c fp1,fp0
+93	opmode $5d fp1,fp0
+94	opmode $5e fp1,fp0
+95	opmode $5f fp1,fp0
+96	opmode $60 fp1,fp0
+97	opmode $61 fp1,fp0
+98	opmode $62 fp1,fp0
+99	opmode $63 fp1,fp0
+100	opmode $64 fp1,fp0
+101	opmode $65 fp1,fp0
+102	opmode $66 fp1,fp0
+103	opmode $67 fp1,fp0
+104	opmode $68 fp1,fp0
+105	opmode $69 fp1,fp0
+106	opmode $6a fp1,fp0
+107	opmode $6b fp1,fp0
+108	opmode $6c fp1,fp0
+109	opmode $6d fp1,fp0
+110	opmode $6e fp1,fp0
+111	opmode $6f fp1,fp0
+112	opmode $70 fp1,fp0
+113	opmode $71 fp1,fp0
+114	opmode $72 fp1,fp0
+115	opmode $73 fp1,fp0
+116	opmode $74 fp1,fp0
+117	opmode $75 fp1,fp0
+118	opmode $76 fp1,fp0
+119	opmode $77 fp1,fp0
+120	opmode $78 fp1,fp0
+121	opmode $79 fp1,fp0
+122	opmode $7a fp1,fp0
+123	opmode $7b fp1,fp0
+124	opmode $7c fp1,fp0
+125	opmode $7d fp1,fp0
+126	opmode $7e fp1,fp0
+127	opmode $7f fp1,fp0
+128	opclass 001 $2400
+129	opclass 001 $3c00
+130	fmove src format 111 (a0),fp0
+131	frestore null, then nothing
+132	OVFL enabled, then FNOP
+133	DZ enabled, then FNOP
+134	OPERR enabled, then FNOP
+135	INEX2 enabled, then FNOP
+136	SNAN enabled, then FNOP
+137	UNFL enabled, then FNOP
+138	INEX1 enabled, then FNOP
+139	OVFL enabled, then nothing (FSAVE)
+140	OVFL enabled, then FMOVE FPSR
+141	OVFL enabled, then FMOVE FPCR
+142	OVFL enabled, then FMOVEM
+143	OVFL enabled, then integer code, FNOP
+144	BSUN enabled, FCMP NaN, FBGT
+145	OPERR enabled, FMOVE.L big to D5
+146	OVFL enabled, FMOVE.S big to D5
+147	FTRAPT
+148	FSIN of a large argument, then FSAVE at once
+149	fmove.p fp0,d2{#17}
+150	fmove.p fp0,d2{d4}
+151	fmove.p fp0,d2{#17}, then FMOVE FPSR
+152	fmove.p d2,fp0
+153	fmove.x fp0,d2
+154	fmove.x d2,fp0
+155	fmove.d fp0,d2
+156	fmove.d d2,fp0
+157	fmove.p fp0,a2{#17}
+158	fmove.l fp0,a2
+159	fmove.l a2,fp0
+160	fmove.p fp0,(d16,pc){#17}
+161	fmove.p fp0,#imm{#17}

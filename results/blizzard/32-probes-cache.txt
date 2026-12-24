@@ -1,0 +1,40 @@
+Sondes-Cache 1 (Labo A1200): le cache du 68020 vide par MOVEC, contre le JSR qui suit
+bloc 0-3: MOVEC sur un mot long, 0 a 3 NOP; 4-7: a cheval sur deux, 0 a 3 NOP; 8: temoin sans MOVEC
+bloc memoire T+  r1 r2
+   0 chip     0   2   2
+   0 chip     2   2   2
+   0 fast     0   2   3
+   0 fast     2   2   3
+   1 chip     0   2   2
+   1 chip     2   2   2
+   1 fast     0   2   3
+   1 fast     2   2   3
+   2 chip     0   2   2
+   2 chip     2   2   2
+   2 fast     0   2   3
+   2 fast     2   2   3
+   3 chip     0   2   2
+   3 chip     2   2   2
+   3 fast     0   2   3
+   3 fast     2   2   3
+   4 chip     0   2   2
+   4 chip     2   2   2
+   4 fast     0   2   3
+   4 fast     2   2   3
+   5 chip     0   2   2
+   5 chip     2   2   2
+   5 fast     0   2   3
+   5 fast     2   2   3
+   6 chip     0   2   2
+   6 chip     2   2   2
+   6 fast     0   2   3
+   6 fast     2   2   3
+   7 chip     0   2   2
+   7 chip     2   2   2
+   7 fast     0   2   3
+   7 fast     2   2   3
+   8 chip     0   1   1
+   8 chip     2   1   1
+   8 fast     0   1   1
+   8 fast     2   1   1
+r1 2 et r2 2: vidage immediat (BAE, WinUAE, Moira); r2 3: la ligne remplie apres le MOVEC n'est pas restee.

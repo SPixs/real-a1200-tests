@@ -1,0 +1,312 @@
+Chrono-Ecarts 2 (Labo A1200)
+horloge E 709379 Hz, DMACON $03F0, Fast $00000000 (0 Ko), chip $00186380, serie memoires
+essai                           tours   tics min   max
+ecrit (a0) + 1 addq              1024      3545   3830
+ecrit (a0) + 3 addq              1024      3758   4049
+ecrit (a0) + 5 addq              1024      5351   5722
+ecrit (a0) + 7 addq              1024      6923   7347
+ecrit (a0) + 9 addq              1024      8629   9012
+ecrit 4(a0) + 0 addq             1024      3543   3831
+ecrit (a0)+ + 0 addq             1024      3540   4026
+ecrit -(a0) + 0 addq             1024      5015   5372
+lit (a0)+ + 0 addq               1024      5636   5918
+ecrit 4(a0) + 1 addq             1024      3549   3835
+ecrit (a0)+ + 1 addq             1024      3761   4121
+ecrit -(a0) + 1 addq             1024      5015   5300
+lit (a0)+ + 1 addq               1024      5633   6006
+ecrit 4(a0) + 2 addq             1024      3769   4057
+ecrit (a0)+ + 2 addq             1024      3968   4256
+ecrit -(a0) + 2 addq             1024      5222   5587
+lit (a0)+ + 2 addq               1024      7242   7529
+ecrit 4(a0) + 4 addq             1024      5348   5640
+ecrit (a0)+ + 4 addq             1024      4707   5091
+ecrit -(a0) + 4 addq             1024      5429   5720
+lit (a0)+ + 4 addq               1024      8919   9208
+ecrit .w -(a0)                   1024      5014   5299
+lit -(a0)                        1024      5633   5916
+ecrit + 2 nop                    1024      5423   5709
+ecrit + 3 nop                    1024      7055   7432
+ecrit nop addq                   1024      5424   5812
+ecrit addq nop                   1024      5220   5706
+ecrit mulu.w                     1024     13917  15810
+ecrit lsl.l d1                   1024      3762   4594
+ecrit lea 4(a0)                  1024      3764   4145
+ecrit 1 addq lit                 1024      8512   8982
+ecrit 2 addq lit                 1024      8711   9092
+ecrit 4 addq lit                 1024     10121  10516
+ecrit 6 addq lit                 1024     11785  12174
+copie (a0)+,(a1)+ + 0 addq       1024      7243   7618
+copie (a0)+,(a1)+ + 1 addq       1024      7249   7535
+copie (a0)+,(a1)+ + 2 addq       1024      7241   7756
+copie (a0)+,(a1)+ + 4 addq       1024      9137   9428
+copie .w (a0)+,(a1)+             1024      7243   7529
+copie (a0),4(a1)                 1024      6822   7181
+movem ecrit 4 + 4 addq           1024      8695   9071
+movem ecrit 4 + 8 addq           1024     10345  10724
+movem ecrit 4 + 12 addq          1024     11973  12363
+movem ecrit 4 -(a0)              1024      7240   7616
+movem.w ecrit 8                  1024      7048   7421
+movem.w lit 8                    1024      8072   8445
+movem ecrit 1                    1024      3764   4046
+movem lit 1                      1024      8510   8880
+ecrit immediat                   1024      3547   3832
+addq.l #1,(a0) + 1 addq          1024      6819   7102
+addq.l #1,(a0) + 2 addq          1024      7050   7429
+addq.l #1,(a0) + 4 addq          1024      8715   9097
+add.l d0,(a0) + 1 addq           1024      6821   7196
+add.l d0,(a0) + 2 addq           1024      6821   7376
+add.l d0,(a0) + 4 addq           1024      8709   9087
+andi.l #-1,(a0) + 1 addq         1024      6825   7110
+andi.l #-1,(a0) + 2 addq         1024      6824   7339
+andi.l #-1,(a0) + 4 addq         1024      8714   9004
+clr.l (a0) + 1 addq              1024      3762   4042
+clr.l (a0) + 2 addq              1024      3763   4047
+clr.l (a0) + 4 addq              1024      5336   5621
+8 not.l (a0)                     1024      6641   6919
+8 bset #3,(a0)                   1024      8322   8694
+8 btst #3,(a0)                   1024      5423   5795
+8 asl.w (a0)                     1024      8321   8602
+8 tas (a0)                       1024     10341  10711
+8 st (a0)                        1024      5013   5296
+8 cmpi.l #1,(a0)                 1024      5420   5791
+8 tst.l (a0)                     1024      5421   5699
+8 add.l (a0),d3                  1024      5421   5701
+8 cmp.l (a0),d3                  1024      5421   5790
+8 addq.w #1,(a0)                 1024      6640   6920
+8 eori.b #1,(a0)                 1024      6641   6923
+4 bsr.s +0 >0                    1024      6229   6509
+4 bsr.s +0 >2                    1024      6229   6601
+4 bsr.s +2 >0                    1024      6818   7098
+4 bsr.s +2 >2                    1024      6233   6513
+4 bsr.w +0 >0                    1024      6018   6389
+4 bsr.w +0 >2                    1024      6018   6299
+4 bsr.w +2 >0                    1024      6018   6298
+4 bsr.w +2 >2                    1024      6016   6297
+4 jsr (a2) +0 >0                 1024      6230   6511
+4 jsr (a2) +0 >2                 1024      6228   6604
+4 jsr (a2) +2 >0                 1024      6821   7102
+4 jsr (a2) +2 >2                 1024      6233   6603
+4 jsr pc +0 >0                   1024      6233   6515
+4 jsr pc +0 >2                   1024      6233   6514
+4 jsr pc +2 >0                   1024      6232   6600
+4 jsr pc +2 >2                   1024      6231   6514
+4 bsr.s addq rts                 1024      6228   6514
+4 bsr.s 3 addq rts               1024      6230   6511
+4 bsr.s rts 4 addq               1024      7872   8246
+4 pea rts                        1024      6017   6299
+4 jmp (a1)                       1024      2466   2746
+8 move.l d0,-(sp) (sp)+,d0       1024      8707   9081
+4 movem 4 -(sp) (sp)+            1024     16979  17352
+4 link unlk                      1024      4591   4873
+8 bra.s +0 >0                    1024      4929   5213
+8 bra.s +0 >2                    1024      4108   4394
+8 bra.s +2 >0                    1024      3999   4282
+8 bra.s +2 >2                    1024      4826   5206
+8 bra.w +0 >0                    1024      5639   5926
+8 bra.w +0 >2                    1024      5746   6037
+8 bra.w +2 >0                    1024      5647   6032
+8 bra.w +2 >2                    1024      5637   5928
+8 bne.s +0 >0                    1024      4928   5215
+8 bne.s +0 >2                    1024      4053   4380
+8 bne.s +2 >0                    1024      4001   4287
+8 bne.s +2 >2                    1024      4826   5110
+8 bne.w +0 >0                    1024      5637   5925
+8 bne.w +0 >2                    1024      5749   6037
+8 bne.w +2 >0                    1024      5592   5928
+8 bne.w +2 >2                    1024      5640   5923
+8 dbf +0 >0                      1024      5641   5926
+8 dbf +0 >2                      1024      5744   6127
+8 dbf +2 >0                      1024      5647   5934
+8 dbf +2 >2                      1024      5637   5925
+8 jmp +0 >0                      1024      6171   6541
+8 jmp +0 >2                      1024      6561   6854
+8 jmp +2 >0                      1024      6467   6751
+8 jmp +2 >2                      1024      6019   6364
+off 8 bra.s +0 >0                1024     13927  14022
+off 8 bra.s +0 >2                1024     11989  12361
+off 8 bra.s +2 >0                1024     11782  12153
+off 8 bra.s +2 >2                1024     13721  13815
+off 8 bne.w +0 >0                1024     13927  14018
+off 8 bne.w +0 >2                1024     17201  17481
+off 8 bne.w +2 >0                1024     17073  17444
+off 8 bne.w +2 >2                1024     13720  13814
+off 8 dbf +0 >0                  1024     13926  14025
+off 8 dbf +0 >2                  1024     17202  17482
+off 8 dbf +2 >0                  1024     17072  17355
+off 8 dbf +2 >2                  1024     13442  13816
+3 nop dbf +0                     4096      2511   2793
+4 nop dbf +0                     4096      3346   3625
+5 nop dbf +0                     4096      3334   3611
+2 nop subq bne.s +0              4096      2513   2791
+3 nop subq bne.s +0              4096      3346   3713
+lsl.l d1 dbf +0                  4096      2513   3199
+lsl.l d1 subq bne.s +0           4096      3126   3815
+move.l (a0) dbf +0               4096      3347   3625
+move.l d0,(a0) dbf +0            4096      1702   1977
+copie dbf +0                     2048      1702   1982
+tst.b (a0) beq.s +0              2048      2524   2802
+3 nop dbf +2                     4096      2791   3070
+4 nop dbf +2                     4096      2923   3203
+5 nop dbf +2                     4096      3332   3786
+2 nop subq bne.s +2              4096      2510   3052
+3 nop subq bne.s +2              4096      2920   3200
+lsl.l d1 dbf +2                  4096      2511   3198
+lsl.l d1 subq bne.s +2           4096      2922   3609
+move.l (a0) dbf +2               4096      4188   4464
+move.l d0,(a0) dbf +2            4096      1702   1980
+copie dbf +2                     2048      2122   2402
+tst.b (a0) beq.s +2              2048      2525   2804
+8 divs.w -/+                     1024     24403  24776
+8 divs.w +/-                     1024     24403  24775
+8 divs.w -/-                     1024     23586  23953
+8 divs.w 1                       1024     23677  23868
+8 divs.l -/+                     1024     39521  39800
+8 divs.l +/-                     1024     39520  39800
+8 divs.l -/-                     1024     38609  38980
+8 divs.l 1                       1024     38609  38982
+8 divs.w trop grand              1024      6973   7255
+8 divu.w 7/1                     1024     19487  19769
+8 divu.w trop grand              1024      4458   4787
+8 divu.l 7/1                     1024     34513  34888
+8 divu.l 64 bits                 1024     35338  35716
+8 divs.l 64 bits                 1024     39431  39813
+8 mulu.w par 0                   1024     11889  12259
+8 mulu.w par -1                  1024     12985  13081
+8 mulu.w par $5555               1024     12799  12988
+8 muls.w par 0                   1024     11833  12251
+8 muls.w par -1                  1024     12983  13074
+8 muls.w par $5555               1024     12799  12987
+8 mulu.l par 0                   1024     19542  19918
+8 mulu.l par -1                  1024     20329  20721
+8 mulu.l par $5555               1024     20360  20743
+8 muls.l par 0                   1024     19543  19822
+8 muls.l par -1                  1024     20361  20736
+8 muls.l par $5555               1024     20328  20728
+8 mulu.l 64 bits                 1024     20361  20735
+8 mulu.w #,d0                    1024     12984  13076
+16 asl.l #8,d0                   1024      5282   5563
+16 asr.l #8,d0                   1024      3641   3974
+16 rol.l #8,d0                   1024      5280   5563
+16 ror.l #1,d0                   1024      5282   5563
+16 roxl.l #2,d0                  1024     10196  10563
+16 roxl.l #8,d0                  1024     10195  10475
+16 roxr.l #1,d0                  1024      3692   3971
+16 asl.w #1,d0                   1024      5283   5563
+16 asl.b #1,d0                   1024      5282   5562
+16 bchg #3,d0                    1024      5281   5620
+16 bclr #3,d0                    1024      5335   5617
+16 bset d1,d0                    1024      5333   5702
+16 bclr d1,d0                    1024      5333   5613
+16 btst d1,d0                    1024      3641   3961
+16 ext.w d0                      1024      3694   3974
+16 extb.l d0                     1024      3695   4062
+16 neg.l d0                      1024      2058   2340
+16 negx.l d0                     1024      2002   2316
+16 subx.l d1,d0                  1024      2055   2059
+16 abcd d1,d0                    1024      3751   4124
+16 sbcd d1,d0                    1024      3751   4030
+16 nbcd d0                       1024      5280   5594
+16 tas d0                        1024      3691   3969
+16 addq.w #1,a1                  1024      2059   2338
+16 adda.w d1,a1                  1024      3695   3976
+16 adda.l d1,a1                  1024      2005   2339
+16 suba.l d1,a1                  1024      2000   2339
+16 cmpa.l d1,a1                  1024      3696   3976
+16 cmpi.l #1,d0                  1024      5341   5630
+16 cmpi.w #1,d0                  1024      3693   3976
+16 addi.w #1,d0                  1024      3700   3984
+16 andi.b #1,d0                  1024      3646   3978
+16 move.w #1,d0                  1024      3695   4070
+16 move.l #1,d0                  1024      5342   5628
+16 movea.l d1,a1                 1024      2002   2340
+16 movea.w d1,a1                 1024      2055   2340
+16 lea (a0),a1                   1024      3695   3974
+16 lea 4(a0,d1.w),a1             1024      5285   5618
+16 lea $1000.w,a1                1024      3693   3976
+16 move.w ccr,d3                 1024      3696   3974
+16 move.w d3,ccr                 1024      3695   3973
+16 bftst d0{4:8}                 1024      6919   7231
+16 bfffo d0{4:8},d3              1024     17026  17305
+16 bfset d0{4:8}                 1024     11887  12256
+16 pack d0,d3,#0                 1024      5280   5589
+16 unpk d0,d3,#0                 1024      6973   7256
+16 moveq #1,d0 ; add.l d1,d0     1024      3699   3984
+16 chk.w d1,d3                   1024      6918   7197
+16 trapf                         1024      3694   4062
+16 asr.l d1,d0 de 1              1024      5332   5611
+16 ror.l d1,d0 de 1              1024      6917   7285
+16 roxl.l d1,d0 de 1             1024     10194  10564
+16 asr.l d1,d0 de 8              1024      5278   5664
+16 ror.l d1,d0 de 8              1024      6916   7196
+16 roxl.l d1,d0 de 8             1024     10195  10563
+16 asr.l d1,d0 de 31             1024      5331   5612
+16 ror.l d1,d0 de 31             1024      6917   7194
+16 roxl.l d1,d0 de 31            1024     10194  10561
+16 lsr.l d1,d0 de 8              1024      5277   5669
+16 roxr.l d1,d0 de 8             1024     10193  10559
+off 0 nop dbf +0                 2048      1704   1984
+off 1 nop dbf +0                 2048      2125   2404
+off 2 nop dbf +0                 2048      2941   3223
+off 3 nop dbf +0                 2048      3356   3636
+off 4 nop dbf +0                 2048      4190   4472
+off 0 nop subq bne.s +0          2048      2122   2403
+off 1 nop subq bne.s +0          2048      2939   3219
+off 2 nop subq bne.s +0          2048      3353   3634
+off lsl.l d1 dbf +0              2048      2527   2528
+off rol.l d1 dbf +0              2048      2527   2807
+off mulu.w dbf +0                2048      4572   4946
+off lsl.l bra.s mulu.w +0        2048      7464   8151
+off addq bra.s addq +0           2048      4594   4874
+off move.l (a0),d0 dbf +0        2048      2942   3223
+off move.l d0,(a0) dbf +0        2048      2527   2807
+off 2 move.l (a0),d0 dbf +0      2048      4594   4875
+off copie dbf +0                 2048      3350   3630
+off andi.w (a0) subq bne.s +0    2048      4169   4541
+off 8 beq.s non pris +0          1024      3973   4254
+off 4 beq.w non pris +0          1024      3973   4255
+off 4 bsr.s rts +0 >0            1024     13510  13603
+off 4 bsr.s rts +0 >2            1024     14348  14442
+off 0 nop dbf +2                 2048      2124   2404
+off 1 nop dbf +2                 2048      2527   2808
+off 2 nop dbf +2                 2048      2942   3312
+off 3 nop dbf +2                 2048      3777   4060
+off 4 nop dbf +2                 2048      4190   4470
+off 0 nop subq bne.s +2          2048      2524   2806
+off 1 nop subq bne.s +2          2048      2939   3219
+off 2 nop subq bne.s +2          2048      3774   4054
+off lsl.l d1 dbf +2              2048      2941   3223
+off rol.l d1 dbf +2              2048      2940   3222
+off mulu.w dbf +2                2048      4996   5674
+off lsl.l bra.s mulu.w +2        2048      7438   7813
+off addq bra.s addq +2           2048      4594   4873
+off move.l (a0),d0 dbf +2        2048      3777   4148
+off move.l d0,(a0) dbf +2        2048      3350   3629
+off 2 move.l (a0),d0 dbf +2      2048      4995   5277
+off copie dbf +2                 2048      3777   4058
+off andi.w (a0) subq bne.s +2    2048      4169   4451
+off 8 beq.s non pris +2          1024      3973   4344
+off 4 beq.w non pris +2          1024      3973   4255
+off 4 bsr.s rts +2 >0            1024     11781  12150
+off 4 bsr.s rts +2 >2            1024     13767  13876
+off 32 nop                        256      2740   3019
+off 32 addq.l #1,d0               256      2740   3023
+off 32 lsl.l #1,d0                256      2740   3021
+off 32 lsl.l d1,d0                256      3556   3838
+off 32 rol.l d1,d0                256      3555   3835
+off 32 add.l #1,d0                256      7701   7983
+off 32 move.w #1,d0               256      5214   5497
+off 32 lea 4(a0),a1               256      5215   5496
+off 32 exg d0,d1                  256      2740   3022
+off 32 mulu.w d1,d0               256     12559  12929
+off 16 move.l (a0),d0             256      3146   3428
+off 16 move.l d0,(a0)             256      2733   3012
+off 16 move.l 4(a0),d0            256      4383   4665
+off 16 move.l #1,(a0)             256      4839   5119
+off 16 addq.l #1,(a0)             256      4376   4749
+off 16 tst.w (a0)                 256      3146   3426
+off 16 clr.l (a0)                 256      2733   3014
+off 16 move.l (a0),(a1)           256      4276   4555
+off 16 move.l (a0),d0 nop         256      4383   4665
+off 16 move.l d0,(a0) nop         256      3555   3835
+off movem ecrit 8                 512      8067   8349
+off movem lit 8                   512      8693   8976

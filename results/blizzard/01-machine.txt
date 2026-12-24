@@ -1,0 +1,27 @@
+Essai 1 : Etat-Machine, avec la Blizzard
+Saturday 15-Jan-11 18:21:05
+Kickstart 39.106, Workbench 40.42
+exec.library 39.47
+scsi.device 37.64
+System: 68020 68882 (INST: Cache)
+PROCESSOR:	CPU 68020/68882fpu
+CUSTOM CHIPS:	AA PAL Alice (id=$0023), AA Lisa (id=$00F8)
+VERS:	Kickstart version 39.106, Exec version 39.47, Disk version 40.42
+RAM:	Node type $A, Attributes $605 (FAST), at $200000-$5FFFFF (4.0 meg)
+	Node type $A, Attributes $703 (CHIP), at $400-$1FFFFF (~2.0 meg)
+BOARDS:
+ RAM (unidentified):   Prod=8512/12($2140/$C) (@$200000 4meg Mem)
+Type  Available    In-Use   Maximum   Largest
+chip    1941160    154968   2096128   1941000
+fast    2619472   1574832   4194304   2608840
+total   4560632   1729800   6290432   2608840
+
+Mounted disks:
+Unit	  Size	  Used	  Free Full Errs   Status   Name
+RAM:     4793K     341    4452   7%   0  Read/Write Ram Disk
+DH0:      246M  251349  253657  50%   0  Read/Write System
+DF0:      No disk present
+
+Volumes available:
+Ram Disk [Mounted]
+System [Mounted]

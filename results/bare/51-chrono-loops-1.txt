@@ -1,0 +1,154 @@
+Chrono-Ecarts 1 (Labo A1200)
+horloge E 709379 Hz, DMACON $03F0, Fast $00000000 (0 Ko), chip $00189CF0, serie memoires
+essai                           tours   tics min   max
+dbf +0                          16384      5790   6072
+nop dbf +0                       8192      3332   3615
+nop nop dbf +0                   8192      4149   5384
+subq bne.s +0                    8192      3329   3612
+addq subq bne.s +0               8192      4559   4841
+2 addq subq bne.s +0             8192      4970   5253
+subq bne.w +0                    8192      3332   3613
+8 bra.s +0                       2048      5692   5979
+8 bra.w +0                       2048      5692   6122
+16 beq.s non pris +0             1024      3898   4181
+8 beq.w non pris +0              1024      3026   3345
+8 bsr.s rts +0                   1024     11770  12142
+8 jsr (a2) rts +0                1024     11772  12146
+dbf +2                          16384      4971   5252
+nop dbf +2                       8192      3889   4173
+nop nop dbf +2                   8192      4152   4524
+subq bne.s +2                    8192      3741   4025
+addq subq bne.s +2               8192      4150   4432
+2 addq subq bne.s +2             8192      5379   5663
+subq bne.w +2                    8192      3741   4023
+8 bra.s +2                       2048      5588   5872
+8 bra.w +2                       2048      5587   5965
+16 beq.s non pris +2             1024      3845   4130
+8 beq.w non pris +2              1024      3028   3311
+8 bsr.s rts +2                   1024     11865  12132
+8 jsr (a2) rts +2                1024     11773  12148
+16 moveq #0,d0                   1024      2058   2340
+16 nop                           1024      2108   2469
+16 addq.l #1,d0                  1024      2058   2341
+16 add.l d1,d0                   1024      2057   2338
+16 add.l #$1234567,d0            1024      5287   5715
+16 cmp.l d1,d0                   1024      2056   2335
+16 and.l d1,d0                   1024      2058   2337
+16 move.l d1,d0                  1024      2058   2338
+16 move.l a0,d0                  1024      2057   2341
+16 clr.l d0                      1024      2054   2339
+16 tst.l d0                      1024      2058   2337
+16 not.l d0                      1024      2057   2339
+16 swap d0                       1024      3695   4065
+16 ext.l d0                      1024      3642   3950
+16 exg d0,d1                     1024      3692   3975
+16 sne d0                        1024      3695   4063
+16 btst #3,d0                    1024      3699   3986
+16 bset #3,d0                    1024      5333   5619
+16 lsl.l #1,d0                   1024      3695   3973
+16 lsl.l #8,d0                   1024      3694   3975
+16 lsr.l #4,d0                   1024      3695   3974
+16 asl.l #1,d0                   1024      5280   5561
+16 asr.l #1,d0                   1024      3692   3972
+16 rol.l #1,d0                   1024      5282   5562
+16 ror.l #8,d0                   1024      5281   5560
+16 roxl.l #1,d0                  1024      3643   4041
+16 lea 4(a0),a1                  1024      3696   3984
+16 lea (a0,d1.l*4),a1            1024      5336   5621
+16 addx.l d1,d0                  1024      2058   2338
+16 bfextu d0{4:8},d3             1024      8609   8892
+16 bfins d1,d0{4:8}              1024     10343  10533
+16 mulu.w d1,d0                  1024     23635  24008
+16 muls.l d1,d0                  1024     38746  39039
+16 lsl.l d1,d0 de 1              1024      5330   5609
+16 asl.l d1,d0 de 1              1024      6916   7197
+16 rol.l d1,d0 de 1              1024      6916   7285
+16 lsl.l d1,d0 de 4              1024      5332   5612
+16 asl.l d1,d0 de 4              1024      6917   7285
+16 rol.l d1,d0 de 4              1024      6916   7195
+16 lsl.l d1,d0 de 16             1024      5330   5700
+16 asl.l d1,d0 de 16             1024      6917   7196
+16 rol.l d1,d0 de 16             1024      6917   7196
+16 lsl.l d1,d0 de 31             1024      5332   5612
+16 asl.l d1,d0 de 31             1024      6916   7195
+16 rol.l d1,d0 de 31             1024      6916   7286
+8 move.l divu.w d1,d0            1024     19489  19857
+8 move.l divs.w d1,d0            1024     23586  23970
+8 move.l divu.l d1,d0            1024     34514  34888
+8 move.l divs.l d1,d0            1024     38610  38981
+chip 16 lit .l                   1024     10389  10758
+chip 16 ecrit .l                 1024      6642   6923
+chip 16 lit .w                   1024     10387  10757
+chip 16 ecrit .w                 1024      6642   6924
+chip 16 lit .b                   1024     10387  10756
+chip 16 ecrit .b                 1024      6639   6921
+chip 2 movem lit 8               1024      8072   8352
+chip 8 lit + 0 addq              1024      5421   5701
+chip 8 ecrit + 0 addq            1024      3348   3628
+chip 8 lit + 2 addq              1024      7053   7336
+chip 8 ecrit + 2 addq            1024      3763   4047
+chip 8 lit + 4 addq              1024      8709   9089
+chip 8 ecrit + 4 addq            1024      4600   4983
+chip 8 lit + 6 addq              1024     10114  10641
+chip 8 ecrit + 6 addq            1024      6165   6456
+chip 8 lit + 8 addq              1024     12248  12351
+chip 8 ecrit + 8 addq            1024      7816   8109
+chip 8 lit + 10 addq             1024     13909  14023
+chip 8 ecrit + 10 addq           1024      9443   9847
+chip 8 lit + 12 addq             1024     15558  15670
+chip 8 ecrit + 12 addq           1024     11145  11389
+chip 8 lit + 14 addq             1024     17049  17625
+chip 8 ecrit + 14 addq           1024     12839  13141
+chip 2 movem ecrit 8             1024      7049   7329
+chip 8 ecrit lit                 1024      8709   8992
+chip 8 ecrit nop                 1024      5421   5702
+chip 16 clr.l                    1024      6821   7196
+chip 8 add.l d0,(a0)             1024      6640   6919
+chip 1 ecrit 24 addq             1024      2927   3214
+chip 2 ecrit 24 addq             1024      3543   3825
+chip 3 ecrit 24 addq             1024      3751   4035
+chip 4 ecrit 24 addq             1024      4365   4742
+ROM 16 lit .l                    1024      5333   5613
+ROM 16 lit .w                    1024      5278   5611
+ROM 16 lit .b                    1024      5333   5610
+ROM 2 movem lit 8                1024      4716   4995
+ROM 8 lit + 0 addq               1024      2874   3153
+ROM 8 lit + 2 addq               1024      4516   4800
+ROM 8 lit + 4 addq               1024      6103   6425
+ROM 8 lit + 6 addq               1024      7808   8193
+ROM 8 lit + 8 addq               1024      9437   9829
+fast 16 lit .l                 absent (pas de Fast RAM ou de 68882)
+fast 16 ecrit .l               absent (pas de Fast RAM ou de 68882)
+fast 16 lit .w                 absent (pas de Fast RAM ou de 68882)
+fast 16 ecrit .w               absent (pas de Fast RAM ou de 68882)
+fast 16 lit .b                 absent (pas de Fast RAM ou de 68882)
+fast 16 ecrit .b               absent (pas de Fast RAM ou de 68882)
+fast 2 movem lit 8             absent (pas de Fast RAM ou de 68882)
+fast 8 lit + 0 addq            absent (pas de Fast RAM ou de 68882)
+fast 8 ecrit + 0 addq          absent (pas de Fast RAM ou de 68882)
+fast 8 lit + 2 addq            absent (pas de Fast RAM ou de 68882)
+fast 8 ecrit + 2 addq          absent (pas de Fast RAM ou de 68882)
+fast 8 lit + 4 addq            absent (pas de Fast RAM ou de 68882)
+fast 8 ecrit + 4 addq          absent (pas de Fast RAM ou de 68882)
+fast 8 lit + 6 addq            absent (pas de Fast RAM ou de 68882)
+fast 8 ecrit + 6 addq          absent (pas de Fast RAM ou de 68882)
+fast 8 lit + 8 addq            absent (pas de Fast RAM ou de 68882)
+fast 8 ecrit + 8 addq          absent (pas de Fast RAM ou de 68882)
+fast 2 movem ecrit 8           absent (pas de Fast RAM ou de 68882)
+fast 8 ecrit lit               absent (pas de Fast RAM ou de 68882)
+fast 8 ecrit nop               absent (pas de Fast RAM ou de 68882)
+fast 16 clr.l                  absent (pas de Fast RAM ou de 68882)
+fast 8 add.l d0,(a0)           absent (pas de Fast RAM ou de 68882)
+fast 1 ecrit 24 addq           absent (pas de Fast RAM ou de 68882)
+fast 2 ecrit 24 addq           absent (pas de Fast RAM ou de 68882)
+fast 3 ecrit 24 addq           absent (pas de Fast RAM ou de 68882)
+fast 4 ecrit 24 addq           absent (pas de Fast RAM ou de 68882)
+16 COLOR00 ecrit                 1024      6828   7117
+8 COLOR00 ecrit + 0 addq         1024      3543   3829
+8 COLOR00 ecrit + 4 addq         1024      5349   5640
+8 COLOR00 ecrit + 8 addq         1024      8627   8923
+16 VHPOSR lu                     1024     10394  10769
+code fast 192 moveq avec cache absent (pas de Fast RAM ou de 68882)
+code fast 192 moveq sans cache absent (pas de Fast RAM ou de 68882)
+code chip 192 moveq avec cache    256     11908  12299
+code chip 192 moveq sans cache    256     15368  15460

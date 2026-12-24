@@ -1,0 +1,69 @@
+Sondes-Puces 2 (Labo A1200)
+Alice: identite $23, Lisa: $00F8
+
+1. COPJMP: le Copper repart-il ? (INTREQ bit 4 mis par sa liste)
+lecture de COPJMP1           repart 1 apres 0 lectures
+lecture de COPJMP2           repart 1 apres 0 lectures
+ecriture de COPJMP1 (temoin) repart 1 apres 0 lectures
+rien (temoin)                repart 0 apres 2000 lectures
+lecture de COPJMP1           repart 1 apres 0 lectures
+lecture de COPJMP2           repart 1 apres 0 lectures
+ecriture de COPJMP1 (temoin) repart 1 apres 0 lectures
+rien (temoin)                repart 0 apres 2000 lectures
+lecture de COPJMP1           repart 1 apres 0 lectures
+lecture de COPJMP2           repart 1 apres 0 lectures
+ecriture de COPJMP1 (temoin) repart 1 apres 0 lectures
+rien (temoin)                repart 0 apres 2000 lectures
+
+2. Registres en ecriture seule, lus (seul, apres ecriture $A5A5, apres lecture $5A5A)
+registre $180 : $0000 $A5A5 $0000
+registre $108 : $32BC $A5A5 $3CCC
+registre $140 : $0000 $0000 $C4BC
+registre $044 : $0000 $0000 $C4BC
+registre $0A8 : $32BC $A5A5 $C4BC
+registre $08E : $32BC $A5A5 $C4BC
+registre $102 : $32BC $0000 $C4BC
+registre $07E : $32BC $A5A5 $C4BC
+ADKCON lu: ADKCONR avant $1100, valeur lue $A5A5, ADKCONR apres $35A5
+
+3. Espace d'adresses (deux mots lus)
+$00DFF002 : $03F0 $A301
+$00DF0002 : $03F0 $A300
+$00DFE002 : $03F0 $A300
+$00DE0002 : $0002 $0004
+$00C00002 : $0002 $0004
+$00C0001C : $0002 $0004
+$00F80000 : $1114 $4EF9
+$00F00000 : $0002 $0004
+$00BFE001 : $FCFF $FCFF
+$00BFE101 : $FFFF $FFFF
+$00BFD000 : $FF7A $FF7E
+$00BFD100 : $FF7A $FF7E
+$00000004 : $0000 $149C
+$01000004 : $0000 $149C
+$00F80004 : $00F8 $00D2
+$01F80004 : $00F8 $00D2
+
+4. Trame: bit LOF (1 longue, 0 courte) et lignes de 8 trames de suite
+telle que le Workbench l'affiche:
+  VPOSR au debut $A300, 8 trames
+  313 lignes, puis LOF 1
+  313 lignes, puis LOF 1
+  313 lignes, puis LOF 1
+  313 lignes, puis LOF 1
+  313 lignes, puis LOF 1
+  313 lignes, puis LOF 1
+  313 lignes, puis LOF 1
+  313 lignes, puis LOF 1
+apres LoadView(NULL) et deux WaitTOF (comme Launch avant les chronos):
+  VPOSR au debut $A300, 8 trames
+  313 lignes, puis LOF 1
+  313 lignes, puis LOF 1
+  313 lignes, puis LOF 1
+  313 lignes, puis LOF 1
+  313 lignes, puis LOF 1
+  313 lignes, puis LOF 1
+  313 lignes, puis LOF 1
+  313 lignes, puis LOF 1
+
+Fin.

@@ -1,0 +1,39 @@
+Chrono-Acces 1 (Labo A1200)
+horloge E 709379 Hz, DMACON $03F0, Fast $00381A28 (1024 Ko), chip $00025F18, serie memoires
+test                            acces   tics min   max
+boucle vide (DBF seul)              0      2485   2671
+cache: MOVEQ                    65536      3920   4106
+fast lecture L suite            16384      3062   3291
+fast lecture W suite            16384      3061   3247
+fast lecture B suite            16384      3061   3248
+fast ecriture L suite           16384      2167   2353
+fast ecriture W suite           16384      2167   2354
+fast lecture L +2                8192      2990   3175
+fast lecture L pas 4            16384      3470   3710
+fast lecture L pas 64           16384      3471   3657
+fast lecture L pas 256          16384      3471   3658
+fast lecture L pas 1K           16384      3472   3657
+fast lecture L pas 2K           16384      3470   3659
+fast ecriture L pas 2K          16384      1835   2020
+fast lecture va-et-vient 4      16384      3059   3300
+fast lecture va-et-vient 2K     16384      3061   3248
+fast lecture va-et-vient 4K     16384      3061   3288
+fast lecture va-et-vient 8K     16384      3061   3248
+fast lecture va-et-vient 64K    16384      3061   3248
+fast lecture va-et-vient 512K   16384      3061   3246
+fast ecriture va-et-vient 4     16384      2168   2354
+fast ecriture va-et-vient 64K   16384      2168   2357
+fast copie a 64                 32768      3847   4044
+fast copie a 512K               32768      3847   4098
+fast code sans cache            65536      5232   5424
+fast code avec cache            65536      3462   3647
+chip lecture L suite            16384     10135  10371
+chip lecture W suite            16384     10134  10370
+chip ecriture L suite           16384      9946  10183
+chip ecriture W suite           16384      9945  10182
+chip code sans cache            16384      5234   5427
+ROM lecture L suite             16384      5098   5282
+ROM lecture W suite             16384      5097   5326
+CIA-A lecture                    4096      8220   8458
+CIA-B lecture                    4096      8221   8457
+VHPOSR lecture                  16384     10136  10376

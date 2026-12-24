@@ -1,0 +1,103 @@
+Sondes-Lionheart 1 (Labo A1200). AttnFlags $8033, VBR $0, programme en $37E0B8
+F: fenetre (0 usuelle, 1 pages du recit, 2 niveau 1), ligne, plan visible
+S: sprite, place (9: aucune), vu
+P: place de l'ecriture de BPL1PTL, premier mot pris a la nouvelle adresse
+I: plans, boucle, delai de l'interruption (moindre, milieu, plus long), tours en 8 images
+F 0 30 0
+F 0 40 0
+F 0 46 1
+F 0 52 1
+F 0 96 1
+F 0 240 1
+F 0 260 1
+F 0 292 1
+F 0 304 0
+F 1 30 0
+F 1 40 0
+F 1 46 1
+F 1 52 1
+F 1 96 1
+F 1 240 1
+F 1 260 1
+F 1 292 1
+F 1 304 1
+F 2 30 0
+F 2 40 0
+F 2 46 1
+F 2 52 1
+F 2 96 1
+F 2 240 1
+F 2 260 0
+F 2 292 0
+F 2 304 0
+S 0 0 1
+S 0 1 1
+S 0 2 1
+S 0 3 1
+S 0 4 1
+S 0 5 1
+S 0 6 1
+S 0 7 1
+S 0 8 1
+S 0 9 0
+S 1 0 1
+S 1 1 1
+S 1 2 1
+S 1 3 1
+S 1 4 1
+S 1 5 1
+S 1 6 1
+S 1 7 1
+S 1 8 1
+S 1 9 0
+P $20 1
+P $22 1
+P $24 1
+P $26 1
+P $28 1
+P $2A 1
+P $2C 1
+P $2E 1
+P $30 1
+P $32 1
+P $34 1
+P $36 1
+P $38 1
+P $3A 1
+P $3C 0
+P $3E 0
+P $40 0
+P $42 0
+P $44 0
+P $46 0
+P $48 0
+P $4A 0
+P $4C 0
+P $4E 0
+P $50 0
+P $52 0
+P $54 0
+P $56 0
+P $58 0
+P $5A 0
+P $5C 0
+P $5E 0
+P $60 0
+P $62 0
+P $64 0
+P $66 0
+P $68 0
+P $6A 0
+P $6C 0
+P $6E 0
+I 0 0 21 21 23 345959
+I 0 1 23 28 33 39836
+I 0 2 25 26 26 73710
+I 0 3 21 25 28 28051
+I 0 4 21 23 28 42983
+I 5 0 23 23 25 345965
+I 5 1 28 32 32 35358
+I 5 2 28 28 28 67713
+I 5 3 23 26 30 28051
+I 5 4 23 25 30 42984
+fin

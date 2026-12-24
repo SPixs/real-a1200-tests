@@ -1,0 +1,143 @@
+disk,index,measure,machine,trials,first_run_colour_clocks,second_run_colour_clocks
+points,0,"empty, cached",blizzard,4 and 5,17,17
+points,1,"56 x moveq #1,d0, cached",blizzard,4 and 5,30,30
+points,2,"56 x add.l d1,d0",blizzard,4 and 5,30,30
+points,3,"56 x lsl.l #8,d0",blizzard,4 and 5,44,44
+points,4,56 x nop,blizzard,4 and 5,30,30
+points,5,"16 x move.l #imm,d0",blizzard,4 and 5,28,28
+points,6,"16 x mulu.w d1,d0",blizzard,4 and 5,72,72
+points,7,"16 x divu.w d1,d0",blizzard,4 and 5,104,104
+points,8,"56 x move.l d0,(a0)",blizzard,4 and 5,183,183
+points,9,"56 x move.l (a0),d0",blizzard,4 and 5,184,184
+points,10,"56 x move.w (a0),d0",blizzard,4 and 5,184,184
+points,11,"56 x move.l (a2),d0 (odd word)",blizzard,4 and 5,297,297
+points,12,"56 x move.l (a1),d0 (ROM)",blizzard,4 and 5,100,100
+points,13,"28 x move.w 6(a5),d0 (VHPOSR), cached",blizzard,4 and 5,101,101
+points,14,"56 x move.b (a3),d0 (CIA), cached",blizzard,4 and 5,573,573
+points,15,"dbf d2 looping 28 times, cached",blizzard,4 and 5,37,37
+points,16,"empty, off",blizzard,4 and 5,21,21
+points,17,"56 x moveq #1,d0, off",blizzard,4 and 5,105,105
+points,18,"56 x move.l (a0),d0, off",blizzard,4 and 5,219,219
+points,19,"56 x move.l d0,(a0), off",blizzard,4 and 5,218,218
+points,20,"empty, cached, DMA",blizzard,4 and 5,21,21
+points,21,"56 x moveq #1,d0, cached, DMA",blizzard,4 and 5,36,36
+points,22,"56 x move.l (a0),d0, cached, DMA",blizzard,4 and 5,227,227
+points,23,"56 x move.l d0,(a0), cached, DMA",blizzard,4 and 5,227,227
+points,24,"empty, off, DMA",blizzard,4 and 5,24,24
+points,25,"56 x moveq #1,d0, off, DMA",blizzard,4 and 5,142,142
+points,26,"56 x move.w d0,(a0), cached",blizzard,4 and 5,183,183
+points,0,"empty, cached",bare,56 and 57,17,17
+points,1,"56 x moveq #1,d0, cached",bare,56 and 57,43,43
+points,2,"56 x add.l d1,d0",bare,56 and 57,43,43
+points,3,"56 x lsl.l #8,d0",bare,56 and 57,71,71
+points,4,56 x nop,bare,56 and 57,44,44
+points,5,"16 x move.l #imm,d0",bare,56 and 57,39,39
+points,6,"16 x mulu.w d1,d0",bare,56 and 57,128,128
+points,7,"16 x divu.w d1,d0",bare,56 and 57,192,192
+points,8,"56 x move.l d0,(a0)",bare,56 and 57,129,129
+points,9,"56 x move.l (a0),d0",bare,56 and 57,184,184
+points,10,"56 x move.w (a0),d0",bare,56 and 57,184,184
+points,11,"56 x move.l (a2),d0 (odd word)",bare,56 and 57,297,297
+points,12,"56 x move.l (a1),d0 (ROM)",bare,56 and 57,100,100
+points,13,"28 x move.w 6(a5),d0 (VHPOSR), cached",bare,56 and 57,102,102
+points,14,"56 x move.b (a3),d0 (CIA), cached",bare,56 and 57,573,573
+points,15,"dbf d2 looping 28 times, cached",bare,56 and 57,58,58
+points,16,"empty, off",bare,56 and 57,20,20
+points,17,"56 x moveq #1,d0, off",bare,56 and 57,104,104
+points,18,"56 x move.l (a0),d0, off",bare,56 and 57,217,217
+points,19,"56 x move.l d0,(a0), off",bare,56 and 57,189,189
+points,20,"empty, cached, DMA",bare,56 and 57,28,28
+points,21,"56 x moveq #1,d0, cached, DMA",bare,56 and 57,50,50
+points,22,"56 x move.l (a0),d0, cached, DMA",bare,56 and 57,235,235
+points,23,"56 x move.l d0,(a0), cached, DMA",bare,56 and 57,199,199
+points,24,"empty, off, DMA",bare,56 and 57,28,28
+points,25,"56 x moveq #1,d0, off, DMA",bare,56 and 57,140,140
+points,26,"56 x move.w d0,(a0), cached",bare,56 and 57,129,129
+loops,0,"empty, cached",blizzard,6 and 7,16,16
+loops,1,"subq.w #1,d2 ; bne.s (27 turns), cached",blizzard,6 and 7,42,42
+loops,2,"the same, off",blizzard,6 and 7,180,180
+loops,3,"empty, off",blizzard,6 and 7,21,21
+loops,4,"dbf d2 (28 turns), off",blizzard,6 and 7,164,164
+loops,5,"andi.w #$F,(a0) ; subq ; bne.s, off",blizzard,6 and 7,336,336
+loops,6,"the same, cached",blizzard,6 and 7,155,155
+loops,7,"move.w (a0),d0 ; dbf d2, off",blizzard,6 and 7,250,250
+loops,8,"16 x bsr.s and rts, cached",blizzard,6 and 7,52,52
+loops,9,"the same, off",blizzard,6 and 7,214,214
+loops,10,"28 x move.w #1,d0 (4 bytes), off",blizzard,6 and 7,105,105
+loops,11,"28 x move.w d1,(a5) (a chips' register), cached",blizzard,6 and 7,101,101
+loops,12,"28 x move.l (a2)+,d0 (chip), cached",blizzard,6 and 7,102,102
+loops,13,"28 x move.w d0,(a0), off",blizzard,6 and 7,119,119
+loops,14,"28 x nop, off",blizzard,6 and 7,63,63
+loops,15,"bra.s to the next ; subq ; bne.s (27 turns), cached",blizzard,6 and 7,63,63
+loops,16,"the same, off",blizzard,6 and 7,316,316
+loops,17,"28 x move.l d0,-(a2) (the stack's way), cached",blizzard,6 and 7,100,100
+loops,18,"28 x tst.w (a0), cached",blizzard,6 and 7,102,102
+loops,19,"14 x move.l (a0),(a3), cached",blizzard,6 and 7,74,74
+loops,20,"28 x move.w (a1),d0 (ROM), cached",blizzard,6 and 7,58,58
+loops,21,"16 x move.l #1,(a0), cached",blizzard,6 and 7,63,63
+loops,22,"28 x exg d0,d1, cached",blizzard,6 and 7,30,30
+loops,0,"empty, cached",bare,54 and 55,16,16
+loops,1,"subq.w #1,d2 ; bne.s (27 turns), cached",bare,54 and 55,68,68
+loops,2,"the same, off",bare,54 and 55,153,153
+loops,3,"empty, off",bare,54 and 55,20,20
+loops,4,"dbf d2 (28 turns), off",bare,54 and 55,135,135
+loops,5,"andi.w #$F,(a0) ; subq ; bne.s, off",bare,54 and 55,288,288
+loops,6,"the same, cached",bare,54 and 55,151,151
+loops,7,"move.w (a0),d0 ; dbf d2, off",bare,54 and 55,221,221
+loops,8,"16 x bsr.s and rts, cached",bare,54 and 55,129,129
+loops,9,"the same, off",bare,54 and 55,253,253
+loops,10,"28 x move.w #1,d0 (4 bytes), off",bare,54 and 55,104,104
+loops,11,"28 x move.w d1,(a5) (a chips' register), cached",bare,54 and 55,72,72
+loops,12,"28 x move.l (a2)+,d0 (chip), cached",bare,54 and 55,101,101
+loops,13,"28 x move.w d0,(a0), off",bare,54 and 55,104,104
+loops,14,"28 x nop, off",bare,54 and 55,62,62
+loops,15,"bra.s to the next ; subq ; bne.s (27 turns), cached",bare,54 and 55,109,109
+loops,16,"the same, off",bare,54 and 55,261,261
+loops,17,"28 x move.l d0,-(a2) (the stack's way), cached",bare,54 and 55,101,101
+loops,18,"28 x tst.w (a0), cached",bare,54 and 55,101,101
+loops,19,"14 x move.l (a0),(a3), cached",bare,54 and 55,73,73
+loops,20,"28 x move.w (a1),d0 (ROM), cached",bare,54 and 55,58,58
+loops,21,"16 x move.l #1,(a0), cached",bare,54 and 55,48,48
+loops,22,"28 x exg d0,d1, cached",bare,54 and 55,43,43
+shifts,0,"the start alone, cached",blizzard,2 and 3,17,17
+shifts,1,"28 x lsr.l d4,d5, cached",blizzard,2 and 3,38,38
+shifts,2,"28 x roxl.l d4,d1, cached",blizzard,2 and 3,59,59
+shifts,3,"28 x lsl.l #1,d1, cached                   (move.l -(a0),d5 ; roxr.l d4,d5, never taken here) ;",blizzard,2 and 3,31,31
+shifts,4,"28 x roxl.l #1,d1, cached                  roxl.l d4,d1 ; dbra d0 (Hardwired's, $E3590)",blizzard,2 and 3,31,31
+shifts,5,"28 x rol.l d4,d1, cached",blizzard,2 and 3,45,45
+shifts,6,"28 x asl.l d4,d1, cached",blizzard,2 and 3,45,45
+shifts,7,"28 x moveq #1,d0, cached",blizzard,2 and 3,24,24
+shifts,8,"the bit loop, 28 turns, cached: lsr.l d4,d5 ; bne.s ;",blizzard,2 and 3,122,122
+shifts,9,"the bit loop, off",blizzard,2 and 3,481,481
+shifts,10,"the start alone, off",blizzard,2 and 3,27,27
+shifts,0,"the start alone, cached",bare,58 and 59,17,17
+shifts,1,"28 x lsr.l d4,d5, cached",bare,58 and 59,59,59
+shifts,2,"28 x roxl.l d4,d1, cached",bare,58 and 59,101,101
+shifts,3,"28 x lsl.l #1,d1, cached                   (move.l -(a0),d5 ; roxr.l d4,d5, never taken here) ;",bare,58 and 59,45,45
+shifts,4,"28 x roxl.l #1,d1, cached                  roxl.l d4,d1 ; dbra d0 (Hardwired's, $E3590)",bare,58 and 59,45,45
+shifts,5,"28 x rol.l d4,d1, cached",bare,58 and 59,73,73
+shifts,6,"28 x asl.l d4,d1, cached",bare,58 and 59,73,73
+shifts,7,"28 x moveq #1,d0, cached",bare,58 and 59,31,31
+shifts,8,"the bit loop, 28 turns, cached: lsr.l d4,d5 ; bne.s ;",bare,58 and 59,228,228
+shifts,9,"the bit loop, off",bare,58 and 59,450,450
+shifts,10,"the start alone, off",bare,58 and 59,26,26
+align,0,"empty, at an even word",blizzard,12 and 13,21,21
+align,1,"dbf, at an even word",blizzard,12 and 13,164,164
+align,2,"dbf, at an odd word",blizzard,12 and 13,193,194
+align,3,"nop ; dbf, at an even word",blizzard,12 and 13,194,194
+align,4,"nop ; dbf, at an odd word",blizzard,12 and 13,249,249
+align,5,"subq ; bne.w, at an even word",blizzard,12 and 13,181,182
+align,6,"subq ; bne.w, at an odd word",blizzard,12 and 13,236,237
+align,7,"bra.w +8 ; subq ; bne.s, at an even word",blizzard,12 and 13,369,369
+align,8,"bra.w +8 ; subq ; bne.s, at an odd word",blizzard,12 and 13,343,343
+align,9,"empty, at an odd word",blizzard,12 and 13,22,22
+align,0,"empty, at an even word",bare,52 and 53,20,20
+align,1,"dbf, at an even word",bare,52 and 53,135,135
+align,2,"dbf, at an odd word",bare,52 and 53,164,164
+align,3,"nop ; dbf, at an even word",bare,52 and 53,164,164
+align,4,"nop ; dbf, at an odd word",bare,52 and 53,193,193
+align,5,"subq ; bne.w, at an even word",bare,52 and 53,154,154
+align,6,"subq ; bne.w, at an odd word",bare,52 and 53,182,182
+align,7,"bra.w +8 ; subq ; bne.s, at an even word",bare,52 and 53,288,288
+align,8,"bra.w +8 ; subq ; bne.s, at an odd word",bare,52 and 53,289,290
+align,9,"empty, at an odd word",bare,52 and 53,21,21

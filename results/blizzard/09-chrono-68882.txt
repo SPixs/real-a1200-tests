@@ -1,0 +1,26 @@
+Chrono-Acces 1 (Labo A1200)
+horloge E 709379 Hz, DMACON $03F0, Fast $003827D0 (1024 Ko), chip $00026278, serie 68882
+test                            acces   tics min   max
+boucle vide (DBF seul)              0      2485   2717
+cache: MOVEQ                    65536      3920   4157
+ADDQ (entier, reference)        16384      1000   1003
+FNOP                            16384     10884  11061
+FADD.X reg                      16384     15103  15158
+FMUL.X reg                      16384     22366  22602
+FDIV.X reg                       4096      8286   8522
+FSQRT.X reg                      4096      8470   8702
+FSIN.X reg                       1024      7575   7793
+FETOX.X reg                      1024     11191  11328
+FATAN.X reg                      1024      8298   8513
+FLOGN.X reg                      1024     10746  10966
+FMOVECR                         16384     10835  11073
+FMOVE.X fast vers reg           16384     25950  26135
+FMOVE.X reg vers fast           16384     30881  31120
+FMOVE.X chip vers reg            4096     10789  11027
+FMOVE.D fast vers reg           16384     20949  21183
+FMOVE.L reg vers Dn             16384     43330  43386
+FMOVEM.X 8 reg vers fast         1024      9251   9485
+FMOVE.P reg vers fast             256      8288   8473
+FADD + 8 ADDQ                    1024      1142   1328
+FDIV + 20 ADDQ                    512      1060   1063
+FSIN + 40 ADDQ                     64       489    532

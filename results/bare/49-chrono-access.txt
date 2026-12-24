@@ -1,0 +1,39 @@
+Chrono-Acces 1 (Labo A1200)
+horloge E 709379 Hz, DMACON $03F0, Fast $00000000 (0 Ko), chip $00184B98, serie memoires
+test                            acces   tics min   max
+boucle vide (DBF seul)              0      5788   6069
+cache: MOVEQ                    65536      7841   8199
+fast lecture L suite           absent (pas de Fast RAM ou de 68882)
+fast lecture W suite           absent (pas de Fast RAM ou de 68882)
+fast lecture B suite           absent (pas de Fast RAM ou de 68882)
+fast ecriture L suite          absent (pas de Fast RAM ou de 68882)
+fast ecriture W suite          absent (pas de Fast RAM ou de 68882)
+fast lecture L +2              absent (pas de Fast RAM ou de 68882)
+fast lecture L pas 4           absent (pas de Fast RAM ou de 68882)
+fast lecture L pas 64          absent (pas de Fast RAM ou de 68882)
+fast lecture L pas 256         absent (pas de Fast RAM ou de 68882)
+fast lecture L pas 1K          absent (pas de Fast RAM ou de 68882)
+fast lecture L pas 2K          absent (pas de Fast RAM ou de 68882)
+fast ecriture L pas 2K         absent (pas de Fast RAM ou de 68882)
+fast lecture va-et-vient 4     absent (pas de Fast RAM ou de 68882)
+fast lecture va-et-vient 2K    absent (pas de Fast RAM ou de 68882)
+fast lecture va-et-vient 4K    absent (pas de Fast RAM ou de 68882)
+fast lecture va-et-vient 8K    absent (pas de Fast RAM ou de 68882)
+fast lecture va-et-vient 64K   absent (pas de Fast RAM ou de 68882)
+fast lecture va-et-vient 512K  absent (pas de Fast RAM ou de 68882)
+fast ecriture va-et-vient 4    absent (pas de Fast RAM ou de 68882)
+fast ecriture va-et-vient 64K  absent (pas de Fast RAM ou de 68882)
+fast copie a 64                absent (pas de Fast RAM ou de 68882)
+fast copie a 512K              absent (pas de Fast RAM ou de 68882)
+fast code sans cache           absent (pas de Fast RAM ou de 68882)
+fast code avec cache           absent (pas de Fast RAM ou de 68882)
+chip lecture L suite            16384     10388  10755
+chip lecture W suite            16384     10162  10537
+chip ecriture L suite           16384      6639   6995
+chip ecriture W suite           16384      6641   7018
+chip code sans cache            16384      5214   5496
+ROM lecture L suite             16384      5328   5616
+ROM lecture W suite             16384      5276   5560
+CIA-A lecture                    4096      8252   8540
+CIA-B lecture                    4096      8257   8544
+VHPOSR lecture                  16384     10168  10555

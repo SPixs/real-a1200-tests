@@ -1,0 +1,6 @@
+# The Amiga's own files, byte for byte: no line ending is ever changed
+results/** -text
+*.adf binary
+*.bin binary
+*.jpg binary
+programs/bin/* binary

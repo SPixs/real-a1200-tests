@@ -1,0 +1,129 @@
+0	fmove	any
+1	fint	wide
+2	fsinh	hyp
+3	fintrz	wide
+4	fsqrt	pos
+5	flognp1	lnp1
+6	fetoxm1	exp
+7	ftanh	hyp
+8	fatan	wide
+9	fasin	unit
+10	fatanh	unit
+11	fsin	trig
+12	ftan	trig
+13	fetox	exp
+14	ftwotox	exp
+15	ftentox	exp
+16	flogn	log
+17	flog10	log
+18	flog2	log
+19	fabs	any
+20	fcosh	hyp
+21	fneg	any
+22	facos	unit
+23	fcos	trig
+24	fgetexp	wide
+25	fgetman	wide
+26	ftst	any
+27	fsincos	trig
+28	fdiv	any2
+29	fmod	mod
+30	fadd	any2
+31	fmul	any2
+32	fsgldiv	any2
+33	frem	mod
+34	fscale	scalex
+35	fsglmul	any2
+36	fsub	any2
+37	fcmp	any2
+38	fscale.l	int32
+39	fscale.w	int16
+40	fscale.b	int8
+41	fscale.s	single
+42	fscale.d	double
+43	fmove.p in	packed
+44	fadd.p in	packed
+45	fmove.p out {d0}	pkout_dyn
+46	fmove.p out {#-64}	pkout
+47	fmove.p out {#-18}	pkout
+48	fmove.p out {#-17}	pkout
+49	fmove.p out {#-16}	pkout
+50	fmove.p out {#-5}	pkout
+51	fmove.p out {#-1}	pkout
+52	fmove.p out {#0}	pkout
+53	fmove.p out {#1}	pkout
+54	fmove.p out {#2}	pkout
+55	fmove.p out {#5}	pkout
+56	fmove.p out {#16}	pkout
+57	fmove.p out {#17}	pkout
+58	fmove.p out {#18}	pkout
+59	fmove.p out {#63}	pkout
+60	fmove.l out	out
+61	fmove.w out	out
+62	fmove.b out	out
+63	fmove.s out	out
+64	fmove.d out	out
+65	fmovecr #$00	none
+66	fmovecr #$01	none
+67	fmovecr #$02	none
+68	fmovecr #$03	none
+69	fmovecr #$04	none
+70	fmovecr #$05	none
+71	fmovecr #$06	none
+72	fmovecr #$07	none
+73	fmovecr #$08	none
+74	fmovecr #$09	none
+75	fmovecr #$0a	none
+76	fmovecr #$0b	none
+77	fmovecr #$0c	none
+78	fmovecr #$0d	none
+79	fmovecr #$0e	none
+80	fmovecr #$0f	none
+81	fmovecr #$10	none
+82	fmovecr #$11	none
+83	fmovecr #$12	none
+84	fmovecr #$13	none
+85	fmovecr #$14	none
+86	fmovecr #$15	none
+87	fmovecr #$16	none
+88	fmovecr #$17	none
+89	fmovecr #$18	none
+90	fmovecr #$19	none
+91	fmovecr #$1a	none
+92	fmovecr #$1b	none
+93	fmovecr #$1c	none
+94	fmovecr #$1d	none
+95	fmovecr #$1e	none
+96	fmovecr #$1f	none
+97	fmovecr #$20	none
+98	fmovecr #$21	none
+99	fmovecr #$22	none
+100	fmovecr #$23	none
+101	fmovecr #$24	none
+102	fmovecr #$25	none
+103	fmovecr #$26	none
+104	fmovecr #$27	none
+105	fmovecr #$28	none
+106	fmovecr #$29	none
+107	fmovecr #$2a	none
+108	fmovecr #$2b	none
+109	fmovecr #$2c	none
+110	fmovecr #$2d	none
+111	fmovecr #$2e	none
+112	fmovecr #$2f	none
+113	fmovecr #$30	none
+114	fmovecr #$31	none
+115	fmovecr #$32	none
+116	fmovecr #$33	none
+117	fmovecr #$34	none
+118	fmovecr #$35	none
+119	fmovecr #$36	none
+120	fmovecr #$37	none
+121	fmovecr #$38	none
+122	fmovecr #$39	none
+123	fmovecr #$3a	none
+124	fmovecr #$3b	none
+125	fmovecr #$3c	none
+126	fmovecr #$3d	none
+127	fmovecr #$3e	none
+128	fmovecr #$3f	none
